@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="robots" content="noindex" />
+    <title>BLOOMERY order form</title>
+  </head>
+  <body>
+    <!-- Lets Netlify Forms register the checkout. Field names must match sendOrder() in index.html. -->
+    <form name="order" method="POST" data-netlify="true" netlify-honeypot="bot-field" hidden>
+      <input type="hidden" name="form-name" value="order" />
+      <input type="hidden" name="subject" value="New BLOOMERY order (%{submissionId})" />
+      <input name="bot-field" />
+      <input type="text" name="name" />
+      <input type="tel" name="phone" />
+      <input type="text" name="order_ref" />
+      <textarea name="items"></textarea>
+      <input type="text" name="total" />
+      <input type="text" name="payment_method" />
+      <input type="text" name="transaction_id" />
+      <input type="text" name="city" />
+      <textarea name="address"></textarea>
+      <input type="text" name="delivery_date" />
+      <input type="text" name="time_slot" />
+      <input type="text" name="subtotal" />
+      <input type="text" name="delivery_fee" />
+      <textarea name="gift_note"></textarea>
+    </form>
+  </body>
+</html>
